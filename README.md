@@ -4,7 +4,7 @@
 
 ![Average sentiment, close to Brexit and this year](images/sentiment-comparison.png)
 
-## What we found
+## Results
 
 | Average score per post | Close to Brexit | June 2023 – June 2024 |
 |---|---|---|
@@ -66,4 +66,4 @@ The easiest way is [Google Colab](https://colab.research.google.com/), where the
 
 You will get different numbers, because the top posts change over time.
 
-*Team project, made by two students for a Data Mining course.*
+*Made for the Data Mining course.*
