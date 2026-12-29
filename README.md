@@ -41,7 +41,7 @@ A score above 0 is positive and a score below 0 is negative. All the averages ar
 
 </details>
 
-<details>
+<details open>
 <summary><b>Most mentioned names</b></summary>
 <br>
 
@@ -57,7 +57,7 @@ The EU comes first in both periods. Germany is second in the older posts and dro
 
 </details>
 
-<details>
+<details open>
 <summary><b>Word clouds of the positive comments</b></summary>
 <br>
 
